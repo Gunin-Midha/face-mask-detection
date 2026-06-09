@@ -2,6 +2,8 @@
 
 Real-time face mask detection using Faster R-CNN with MobileNetV3-Large FPN backbone. Detects and classifies faces into three categories with bounding boxes.
 
+[![Hugging Face Spaces](https://img.shields.io/badge/🤗%20Hugging%20Face-Live%20Demo-blue)](https://huggingface.co/spaces/GuninM/face-mask-detection)
+
 **Dataset:** [Face Mask Detection](https://www.kaggle.com/datasets/andrewmvd/face-mask-detection) — 853 images, 4,072 annotated faces
 
 ---
