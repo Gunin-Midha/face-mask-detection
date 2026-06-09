@@ -30,15 +30,27 @@ Why Faster R-CNN over YOLO? Built into torchvision with no extra dependencies, s
 
 ## Results
 
-| Metric | Score |
-|--------|-------|
-| With Mask F1 | ~0.89 |
-| Without Mask F1 | ~0.85 |
-| Incorrect Mask F1 | ~0.72 |
-| Mean F1 | ~0.82 |
+| Class | Precision | Recall | F1 |
+|-------|-----------|--------|----|
+| with_mask | 0.945 | 0.870 | 0.906 |
+| without_mask | 0.860 | 0.494 | 0.628 |
+| mask_weared_incorrect | 0.400 | 0.364 | 0.381 |
+| **Best Mean F1** | **0.922** | **0.792** | **0.679** |
 
-*Incorrect mask class is hardest — visually similar to with_mask and fewest training examples.*
+*Evaluated at IoU=0.5, confidence threshold=0.5*  
+*mask_weared_incorrect is hardest — visually similar to with_mask and 8:1 class imbalance*
 
+## Sample Predictions
+![predictions](results/pred_maksssksksss150.png)
+
+## EigenCAM Explainability
+EigenCAM visualizes which regions of the image the backbone focuses on when making predictions. 
+Hot regions (red/yellow) indicate areas with strongest feature activations.
+
+![eigencam](results/cam_maksssksksss150.png)
+
+## EDA
+![class balance](results/eda_class_balance.png)
 ---
 
 ## Project Structure
